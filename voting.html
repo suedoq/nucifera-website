@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>voting links · nucifera</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-inner">
+            <div id="player-count" class="player-count">
+                <span class="status-dot"></span>
+                <span class="player-count-text">Checking…</span>
+            </div>
+
+            <div class="nav-links">
+                <a class="nav-link" href="index.html">home</a>
+                <a class="nav-link" href="rules.html">rules</a>
+                <a class="nav-link" aria-current="page" href="voting.html">voting links</a>
+            </div>
+
+            <button id="copy-ip" class="copy-ip" type="button" data-ip="play.nucifera.cc">
+                <svg class="icon icon-copy" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+                    <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
+                </svg>
+                <svg class="icon icon-check" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                <span class="copy-ip-text">play.nucifera.cc</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="voting">
+        <h1 class="page-heading">voting links</h1>
+
+        <p class="description">Vote for nucifera to get 8 shards.</p>
+
+        <div id="links">
+            <a class="link-button" href="https://serverlist.net/" target="_blank" rel="noopener">serverlist.net</a>
+            <a class="link-button" href="https://playerpicked.com/servers/nucifera" target="_blank" rel="noopener">playerpicked.com</a>
+        </div>
+    </main>
+</body>
+</html>
